@@ -1,0 +1,25 @@
+
+
+body{
+    background-color: black;
+    text-align: center;
+    
+}
+
+h1{
+color: yellow;
+font-style: oblique;
+ 
+}
+
+h2{
+color: yellow;
+font-style: italic;
+ 
+}
+
+label{
+    color: yellow;
+    font-style: italic;
+     
+}
